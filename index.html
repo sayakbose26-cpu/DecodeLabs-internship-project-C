@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Man | Friendly Neighborhood & National Defense</title>
+    <meta name="description"
+        content="I am Spider-Man. Step into my command center, test my web shooters, choose suits, and defend the country against villain attacks.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700;800&family=Outfit:wght@300;400;600;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="spider-sense-overlay" class="spider-sense-overlay">
+        <div class="danger-indicator left">⚡ DANGER DETECTED</div>
+        <div class="danger-indicator right">⚠ VILLAIN ATTACK INCOMING</div>
+    </div>
+
+    <div id="hanging-spidey-container" class="hanging-spidey-container" aria-hidden="true">
+        <div class="web-line"></div>
+        <div class="spidey-hanging-figure">
+            <svg class="spidey-svg" viewBox="0 0 120 150" width="95" height="118">
+                <g transform="translate(60, 75) scale(1, -1) translate(-60, -75)">
+                    <line x1="60" y1="0" x2="60" y2="30" stroke="#FFFFFF" stroke-width="3.5" stroke-dasharray="3 3" />
+                    <path d="M 45 30 Q 60 22 75 30" stroke="#FF001B" stroke-width="5" fill="none" />
+                    <path d="M 42 55 C 34 35 86 35 78 55 C 86 85 34 85 42 55 Z" fill="#FF001B" stroke="#05070D"
+                        stroke-width="3" />
+                    <path d="M 48 55 C 42 42 78 42 72 55 C 78 72 42 72 48 55 Z" fill="#0066FF" />
+                    <path
+                        d="M 60 52 Q 56 60 60 66 Q 64 60 60 52 M 60 56 L 52 50 M 60 56 L 68 50 M 60 62 L 51 68 M 60 62 L 69 68"
+                        stroke="#FFFFFF" stroke-width="2" fill="none" />
+                    <path d="M 42 48 L 26 30 L 45 30 M 78 48 L 94 30 L 75 30" stroke="#0066FF" stroke-width="8"
+                        fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M 42 48 L 26 30 L 45 30 M 78 48 L 94 30 L 75 30" stroke="#FF001B" stroke-width="4"
+                        fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M 45 72 L 32 94 L 56 106 M 75 72 L 88 94 L 64 106" stroke="#FF001B" stroke-width="6"
+                        fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                    <ellipse cx="60" cy="115" rx="22" ry="26" fill="#FF001B" stroke="#05070D" stroke-width="3" />
+                    <path d="M 44 110 Q 52 106 58 118 Q 47 122 44 110 Z" fill="#FFFFFF" stroke="#05070D"
+                        stroke-width="3.5" />
+                    <path d="M 76 110 Q 68 106 62 118 Q 73 122 76 110 Z" fill="#FFFFFF" stroke="#05070D"
+                        stroke-width="3.5" />
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-spider">SPIDER</span>-MAN
+                <span class="logo-badge">HERO HQ</span>
+            </a>
+
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-item active">HOME</a>
+                <a href="#about" class="nav-item">IDENTITY</a>
+                <a href="#powers" class="nav-item">POWERS</a>
+                <a href="#web-shooter" class="nav-item">SHOOTER</a>
+                <a href="#villains" class="nav-item">DEFEND CITY</a>
+                <a href="#missions" class="nav-item">MISSIONS</a>
+                <a href="#suits" class="nav-item">SUITS</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary" id="nav-suit-up-btn">SUIT UP</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-bg-skyline"></div>
+            <div class="hero-moon"></div>
+            <div class="hero-fog"></div>
+            <div class="corner-web top-left"></div>
+            <div class="corner-web top-right"></div>
+
+            <div class="hero-content">
+                <div class="hero-badge" id="hero-status-badge">PROTECTING THE NATION</div>
+                <h1 class="hero-title">
+                    I AM SPIDER-MAN.<br>
+                    MY CITY. MY COUNTRY.<br>
+                    <span class="text-glow-red">MY RESPONSIBILITY.</span>
+                </h1>
+                <p class="hero-subtitle">WELCOME TO MY HERO COMMAND CENTER</p>
+                <p class="hero-description">
+                    Step into my headquarters. Test my web shooters, unlock advanced suits, monitor national villain
+                    threats, and protect the country alongside me.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" id="hero-suit-up-btn">SUIT UP FOR BATTLE</button>
+                    <a href="#villains" class="btn btn-secondary btn-large" id="hero-swing-btn">DEFEND THE CITY</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding about-section" id="about">
+            <div class="corner-web bottom-right"></div>
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">ORIGIN & SECRET IDENTITY</span>
+                    <h2 class="section-title">THE HERO BEHIND THE MASK</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-visual-card">
+                        <div class="spidey-mask-graphic" id="hero-portrait-graphic">
+                            <!-- Default Spider-Man Mask SVG -->
+                            <svg viewBox="0 0 200 240" class="mask-svg">
+                                <path
+                                    d="M 100 15 C 165 15 190 75 185 150 C 180 210 130 235 100 238 C 70 235 20 210 15 150 C 10 75 35 15 100 15 Z"
+                                    fill="#FF001B" stroke="#05070D" stroke-width="5" />
+                                <path
+                                    d="M 100 15 L 100 238 M 15 150 Q 100 165 185 150 M 25 95 Q 100 115 175 95 M 40 55 Q 100 75 160 55 M 30 185 Q 100 205 170 185"
+                                    stroke="#05070D" stroke-width="2.5" fill="none" opacity="0.7" />
+                                <path d="M 40 100 Q 88 90 95 135 Q 60 160 35 120 Z" fill="#FFFFFF" stroke="#05070D"
+                                    stroke-width="7" />
+                                <path d="M 160 100 Q 112 90 105 135 Q 140 160 165 120 Z" fill="#FFFFFF" stroke="#05070D"
+                                    stroke-width="7" />
+                            </svg>
+                        </div>
+                        <div class="hero-identity-tag" id="identity-tag">MASK ON — SPIDER-MAN</div>
+                    </div>
+
+                    <div class="about-text-content">
+                        <h3 class="about-headline">PETER PARKER — YOUR FRIENDLY NEIGHBORHOOD HERO</h3>
+                        <p class="about-paragraph">
+                            I was just an ordinary high school kid from Queens until a radioactive spider bite gifted me
+                            incredible abilities.
+                        </p>
+                        <p class="about-paragraph">
+                            Uncle Ben taught me that with great power comes great responsibility. Whenever dangerous
+                            villains threaten our streets or our country, I rise to protect the innocent.
+                        </p>
+
+                        <div class="reveal-box" id="hero-info-box">
+                            <span class="reveal-label">SECRET IDENTITY STATUS:</span>
+                            <p class="reveal-text" id="hero-identity-text">SPIDER-MAN MASK ACTIVE</p>
+                        </div>
+
+                        <button class="btn btn-primary" id="reveal-hero-btn">REVEAL PETER PARKER</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding powers-section" id="powers">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">SUPERHUMAN ARSENAL</span>
+                    <h2 class="section-title">WHAT MAKES ME SPIDER-MAN?</h2>
+                </div>
+
+                <div class="powers-grid">
+                    <div class="power-card" data-power="spider-sense">
+                        <div class="power-number">01</div>
+                        <h3 class="power-name">SPIDER-SENSE</h3>
+                        <p class="power-desc">Detect incoming attacks and villain ambushes before they strike.</p>
+                        <div class="power-status-badge">STATUS: OFFLINE</div>
+                        <button class="btn btn-secondary power-activate-btn">ACTIVATE</button>
+                    </div>
+
+                    <div class="power-card" data-power="wall-crawling">
+                        <div class="power-number">02</div>
+                        <h3 class="power-name">WALL-CRAWLING</h3>
+                        <p class="power-desc">Adhere to any surface and scale skyscrapers at top speed.</p>
+                        <div class="power-status-badge">STATUS: OFFLINE</div>
+                        <button class="btn btn-secondary power-activate-btn">ACTIVATE</button>
+                    </div>
+
+                    <div class="power-card" data-power="web-shooters">
+                        <div class="power-number">03</div>
+                        <h3 class="power-name">WEB-SHOOTERS</h3>
+                        <p class="power-desc">High-tensile web fluid formulated in my lab to swing and trap foes.</p>
+                        <div class="power-status-badge">STATUS: OFFLINE</div>
+                        <button class="btn btn-secondary power-activate-btn">ACTIVATE</button>
+                    </div>
+
+                    <div class="power-card" data-power="super-strength">
+                        <div class="power-number">04</div>
+                        <h3 class="power-name">SUPER STRENGTH</h3>
+                        <p class="power-desc">Catch falling armored trucks, lift 10 tons, and stop runaway trains.</p>
+                        <div class="power-status-badge">STATUS: OFFLINE</div>
+                        <button class="btn btn-secondary power-activate-btn">ACTIVATE</button>
+                    </div>
+
+                    <div class="power-card" data-power="agility">
+                        <div class="power-number">05</div>
+                        <h3 class="power-name">ACROBATIC AGILITY</h3>
+                        <p class="power-desc">Dodge gunfire, leap across city blocks, and perform impossible flips.</p>
+                        <div class="power-status-badge">STATUS: OFFLINE</div>
+                        <button class="btn btn-secondary power-activate-btn">ACTIVATE</button>
+                    </div>
+
+                    <div class="power-card" data-power="healing">
+                        <div class="power-number">06</div>
+                        <h3 class="power-name">RAPID HEALING</h3>
+                        <p class="power-desc">Accelerated metabolism to recover quickly after heavy battles.</p>
+                        <div class="power-status-badge">STATUS: OFFLINE</div>
+                        <button class="btn btn-secondary power-activate-btn">ACTIVATE</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding web-shooter-section" id="web-shooter">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">WEB LAUNCHER TARGET RANGE</span>
+                    <h2 class="section-title">TEST MY WEB SHOOTERS</h2>
+                    <p class="section-desc">Press THWIP! to launch a high-speed web fluid strand at the target.</p>
+                </div>
+
+                <div class="shooter-arena" id="shooter-arena">
+                    <div class="shooter-origin">
+                        <div class="shooter-gauntlet">🕸️</div>
+                        <span>WEB GAUNTLET</span>
+                    </div>
+
+                    <div class="target-board" id="shooter-target">
+                        <div class="target-ring outer"></div>
+                        <div class="target-ring inner"></div>
+                        <div class="target-center">🎯</div>
+                        <div class="target-status" id="target-status-text">TARGET LOCKED</div>
+                    </div>
+                </div>
+
+                <div class="shooter-controls text-center">
+                    <button class="btn btn-primary btn-large thwip-btn" id="thwip-btn">THWIP!</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW EXPANDED SECTION: SPIDER-SENSE & NATIONAL VILLAIN DEFENSE -->
+        <section class="section-padding spider-sense-section" id="villains">
+            <div class="container text-center">
+                <span class="section-subtitle">EARLY WARNING & NATIONAL DEFENSE SYSTEM</span>
+                <h2 class="section-title">SPIDER-SENSE & VILLAIN RADAR</h2>
+                <p class="section-desc">Turn on my Spider-Sense radar to detect and neutralize supervillain attacks
+                    across the country!</p>
+
+                <div class="toggle-control-box">
+                    <span class="toggle-state-text off" id="sense-off-label">OFF</span>
+                    <button class="switch-toggle" id="spider-sense-switch" aria-label="Toggle Spider-Sense Radar">
+                        <span class="switch-ball"></span>
+                    </button>
+                    <span class="toggle-state-text on" id="sense-on-label">ON</span>
+                </div>
+
+                <!-- DEFENSE COMMAND CENTER DISPLAY -->
+                <div class="sense-status-box" id="sense-status-box">
+                    <div class="sense-pulse-ring"></div>
+                    <h3 class="sense-status-text" id="sense-status-text">SPIDER-SENSE RADAR STANDBY</h3>
+
+                    <!-- ACTIVE VILLAIN THREAT CARD (DYNAMICALLY UPDATED VIA JS) -->
+                    <div class="villain-threat-panel hidden" id="villain-threat-panel">
+                        <div class="villain-header">
+                            <span class="threat-level-badge" id="villain-threat-level">CRITICAL THREAT</span>
+                            <span class="threat-score" id="threat-score-count">THREATS NEUTRALIZED: 0</span>
+                        </div>
+
+                        <div class="villain-body">
+                            <div class="villain-avatar" id="villain-icon">🎃</div>
+                            <div class="villain-info">
+                                <h4 class="villain-name" id="villain-name">GREEN GOBLIN</h4>
+                                <p class="villain-location" id="villain-location">LOCATION: TIMES SQUARE, NYC</p>
+                                <p class="villain-desc" id="villain-desc">Pumpkin bombs detected! Glider attack
+                                    targeting civilian crowd.</p>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-large defend-btn" id="intercept-villain-btn">INTERCEPT &
+                            NEUTRALIZE VILLAIN 🕸️</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding missions-section" id="missions">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">HERO DISPATCH LOG</span>
+                    <h2 class="section-title">ACTIVE NEIGHBORHOOD MISSIONS</h2>
+                </div>
+
+                <div class="missions-grid">
+                    <div class="mission-card">
+                        <div class="mission-header">
+                            <span class="mission-code">MISSION 01</span>
+                            <span class="mission-badge" id="mission-status-1">STATUS: WAITING</span>
+                        </div>
+                        <h3 class="mission-title">STOP THE ARMORED HEIST</h3>
+                        <p class="mission-desc">A heavy bank robbery is underway in Queens! Intercept the high-speed
+                            getaway van.</p>
+                        <button class="btn btn-secondary mission-btn" data-mission="1">ACCEPT MISSION</button>
+                    </div>
+
+                    <div class="mission-card">
+                        <div class="mission-header">
+                            <span class="mission-code">MISSION 02</span>
+                            <span class="mission-badge" id="mission-status-2">STATUS: WAITING</span>
+                        </div>
+                        <h3 class="mission-title">SECURE OSCORP REACTOR</h3>
+                        <p class="mission-desc">Oscorp experimental core overloading! Evacuate scientists and webbing
+                            the reactor.</p>
+                        <button class="btn btn-secondary mission-btn" data-mission="2">ACCEPT MISSION</button>
+                    </div>
+
+                    <div class="mission-card">
+                        <div class="mission-header">
+                            <span class="mission-code">MISSION 03</span>
+                            <span class="mission-badge" id="mission-status-3">STATUS: WAITING</span>
+                        </div>
+                        <h3 class="mission-title">ROOFTOP CITIZEN RESCUE</h3>
+                        <p class="mission-desc">Distress signal atop Empire State Building! Web-swing up before time
+                            runs out.</p>
+                        <button class="btn btn-secondary mission-btn" data-mission="3">ACCEPT MISSION</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding suits-section" id="suits">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">HIGH-TECH ARMORY</span>
+                    <h2 class="section-title">SELECT MY SPIDER-SUIT</h2>
+                </div>
+
+                <div class="suit-selector-container">
+                    <div class="suit-cards-list">
+                        <div class="suit-card active" data-suit="classic">
+                            <div class="suit-tag">CLASSIC</div>
+                            <h3 class="suit-name">RED & BLUE</h3>
+                            <p class="suit-short-desc">The iconic suit built with reinforced web-fibers and spider
+                                emblems.</p>
+                        </div>
+
+                        <div class="suit-card" data-suit="stealth">
+                            <div class="suit-tag">STEALTH</div>
+                            <h3 class="suit-name">DARK MODE</h3>
+                            <p class="suit-short-desc">Tactical night ops suit equipped with light-bending stealth mesh.
+                            </p>
+                        </div>
+
+                        <div class="suit-card" data-suit="future">
+                            <div class="suit-tag">FUTURE</div>
+                            <h3 class="suit-name">ADVANCED NANO-SUIT</h3>
+                            <p class="suit-short-desc">Stark nanotech armor with automated web-wings and neural radar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="suit-display-panel" id="suit-display-panel">
+                        <div class="suit-preview-graphic" id="suit-preview-graphic">
+                            <span class="suit-emblem" id="suit-emblem">🕷️</span>
+                        </div>
+                        <div class="suit-details">
+                            <span class="suit-badge-active" id="suit-badge-active">ACTIVE SUIT</span>
+                            <h3 class="suit-display-title" id="suit-display-title">CLASSIC RED & BLUE</h3>
+                            <p class="suit-display-desc" id="suit-display-desc">
+                                The timeless neighborhood suit built with flexible web-fibers, classic emblem, and
+                                integrated web shooters.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding city-swing-section" id="city-swing">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">NEW YORK PATROL</span>
+                    <h2 class="section-title">SWING THROUGH THE CITY</h2>
+                </div>
+
+                <div class="city-canvas" id="city-canvas">
+                    <div class="city-skyline-svg"></div>
+                    <div class="swing-web-line" id="swing-web-line"></div>
+                    <div class="swinging-hero" id="swinging-hero">
+                        🕷️
+                    </div>
+                    <div class="swing-status-overlay" id="swing-status-text">PATROL READY</div>
+                </div>
+
+                <div class="swing-controls text-center">
+                    <button class="btn btn-primary btn-large" id="start-swing-btn">SWING ACROSS CITY!</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding advice-section" id="advice">
+            <div class="container text-center">
+                <span class="section-subtitle">WORDS OF WISDOM</span>
+                <h2 class="section-title">SPIDER-MAN'S ADVICE</h2>
+
+                <div class="advice-card">
+                    <div class="quote-mark">“</div>
+                    <p class="advice-quote" id="advice-quote-text">
+                        Stay alert. The city needs you.
+                    </p>
+                    <div class="quote-author">— PETER PARKER</div>
+                </div>
+
+                <button class="btn btn-secondary btn-large" id="get-advice-btn">GET ADVICE</button>
+            </div>
+        </section>
+
+        <section class="section-padding final-cta-section" id="contact">
+            <div class="corner-web bottom-left"></div>
+            <div class="container text-center">
+                <h2 class="cta-title">OUR COUNTRY NEEDS A HERO.</h2>
+                <p class="cta-subtitle">ARE YOU READY TO STAND WITH SPIDER-MAN?</p>
+
+                <div class="cta-action-box">
+                    <button class="btn btn-primary btn-huge" id="final-suit-up-btn">SUIT UP NOW →</button>
+                </div>
+
+                <div class="cta-response-msg" id="cta-response-msg"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-spider">SPIDER</span>-MAN
+                </a>
+                <p class="footer-tagline">Official Hero HQ — Protecting the Neighborhood & the Nation.</p>
+            </div>
+
+            <nav class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">Identity</a>
+                <a href="#powers">Powers</a>
+                <a href="#villains">Defend City</a>
+                <a href="#missions">Missions</a>
+                <a href="#suits">Suits</a>
+            </nav>
+
+            <div class="footer-tech">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">Vanilla JS</span>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>Built with HTML, CSS & JavaScript for Frontend Development Internship Project 3.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
